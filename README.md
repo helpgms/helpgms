@@ -194,7 +194,7 @@ AI 기술을 실제 서비스로 구현하고,
 
 - Period: 2025 ~ 2026
 - Type: Capstone Design
-- Role: Backend Developer
+- Role: Backend Developer + DB 담당
 
 **Tech Stack**
 
@@ -246,7 +246,7 @@ AI 기술을 실제 서비스로 구현하고,
 ### 2026
 
 - AI Engineering Bootcamp (2026.10 ~ Present)
-- 성결대학교 공과대학 학생회장
+- 성결대학교 제24대 IT공과대학 학생회장
 - 공공데이터 API 아이디어 경진대회 참여 — 놓치지마
 - Re:TIL 개인 프로젝트 개발
 - AI 면접 시스템 졸업작품
@@ -302,9 +302,9 @@ AI 기술을 실제 서비스로 구현하고,
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=helpgms&show_icons=true&theme=tokyonight&hide_border=true" height="170" alt="GitHub Stats" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=helpgms&theme=tokyonight" alt="GitHub Stats" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=helpgms&layout=compact&theme=tokyonight&hide_border=true" height="170" alt="Top Languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=helpgms&theme=tokyonight" alt="Top Languages" />
 
 <img src="https://streak-stats.demolab.com?user=helpgms&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
@@ -316,7 +316,7 @@ AI 기술을 실제 서비스로 구현하고,
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=helpgms&theme=tokyo-night&hide_border=true" alt="GitHub Activity Graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=helpgms&theme=tokyonight" alt="Contribution Activity" />
 
 </div>
 
